@@ -42,10 +42,11 @@ Starting stack: **216**. This journal tracks my progress toward **20,000**, begi
 | 2026-11-05 | 0.1/0.2/0.4 (0.1) | 445.90 | +45.81 |
 | 2026-11-06 | 0.1/0.2/0.4 (0.1) | 0.00 | -445.90 |
 | 2026-11-25 | 5.50 Turbo, 25.00 6-Max Turbo, 8.88 6-Max Hyper | 447.45 | +47.45 |
+| 2026-12-14 | 0.1/0.25 | 459.97 | +12.52 |
 
 I bought back in for 400 on November 25.
 
-Profit to date = **-168.55**
+Profit to date = **-156.03**
 
 ## Profit Progress
 
