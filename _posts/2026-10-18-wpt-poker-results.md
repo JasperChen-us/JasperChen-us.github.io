@@ -20,6 +20,7 @@ permalink: /blog/wpt-poker-results/
 | Date | Level | Total stack | Daily profit/loss |
 | --- | --- | ---: | ---: |
 | 2026-12-17 | Opening buy-in | 324.00 | 0.00 |
+| 2026-12-17 | 0.05/0.1 (0.5) | 345.03 | +21.03 |
 {: #wpt-table }
 
 <div class="profit-chart" data-table="wpt-table" data-name="WPT"></div>
