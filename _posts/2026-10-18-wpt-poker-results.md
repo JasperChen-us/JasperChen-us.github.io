@@ -21,6 +21,7 @@ permalink: /blog/wpt-poker-results/
 | --- | --- | ---: | ---: |
 | 2026-12-17 | Opening buy-in | 324.00 | 0.00 |
 | 2026-12-17 | 0.05/0.1 (0.5) | 345.03 | +21.03 |
+| 2026-12-30 | 0.5/0.1 (0.5) | 341.24 | -3.79 |
 {: #wpt-table }
 
 <div class="profit-chart" data-table="wpt-table" data-name="WPT"></div>
@@ -30,6 +31,7 @@ permalink: /blog/wpt-poker-results/
 | Date | Level | Total stack | Daily profit/loss |
 | --- | --- | ---: | ---: |
 | 2026-12-17 | Opening buy-in | 300.00 | 0.00 |
+| 2026-12-30 | MTT | 268.21 | -31.79 |
 {: #coinpoker-table }
 
 <div class="profit-chart" data-table="coinpoker-table" data-name="CoinPoker"></div>
