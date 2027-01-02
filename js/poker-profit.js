@@ -17,7 +17,7 @@
     }
 
     const heading = document.createElement('header');
-    const title = host.dataset.name + ' cumulative profit';
+    const title = 'Total Net Profit';
     heading.textContent = title;
     const total = document.createElement('span');
     total.textContent = format(profit);
@@ -93,24 +93,17 @@
     render(host.clientWidth);
   }
 
-  const combined = new Map();
-  const starts = [];
-  for (const host of document.querySelectorAll('.profit-chart[data-table]')) {
-    const table = document.getElementById(host.dataset.table);
-    const [opening, ...rows] = table.tBodies[0].rows;
-    const start = opening.cells[0].textContent.trim();
-    starts.push(start);
-    const days = new Map();
-    for (const row of rows) {
-      const date = row.cells[0].textContent.trim();
-      const raw = row.cells[3].textContent.trim();
-      const amount = cents(raw);
-      if (!date || !Number.isFinite(Date.parse(date)) || !raw || !Number.isFinite(amount)) continue;
-      addResult(days, date, amount);
-      addResult(combined, date, amount);
-    }
-    plot(host, start, 0, days);
+  const table = document.getElementById('wpt-table');
+  const [opening, ...rows] = table.tBodies[0].rows;
+  const start = opening.cells[0].textContent.trim();
+  const days = new Map();
+  for (const row of rows) {
+    const date = row.cells[0].textContent.trim();
+    const raw = row.cells[3].textContent.trim();
+    const amount = cents(raw);
+    if (!date || !Number.isFinite(Date.parse(date)) || !raw || !Number.isFinite(amount)) continue;
+    addResult(days, date, amount);
   }
   const prior = cents(document.getElementById('prior-profit').textContent);
-  plot(document.getElementById('total-profit'), starts.sort()[0], prior, combined);
+  plot(document.getElementById('total-profit'), start, prior, days);
 })();
