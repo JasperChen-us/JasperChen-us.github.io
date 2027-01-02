@@ -49,4 +49,4 @@ permalink: /blog/wpt-poker-results/
   }
 </style>
 
-<script src="/js/poker-profit.js?v=2"></script>
+<script src="/js/poker-profit.js?v={{ site.time | date: '%s' }}"></script>
