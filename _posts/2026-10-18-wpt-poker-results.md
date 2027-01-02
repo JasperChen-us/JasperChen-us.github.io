@@ -24,23 +24,8 @@ permalink: /blog/wpt-poker-results/
 | 2026-12-30 | 0.5/0.1 (0.5) | 341.24 | -3.79 |
 {: #wpt-table }
 
-<div class="profit-chart" data-table="wpt-table" data-name="WPT"></div>
-
-## CoinPoker Results
-
-| Date | Level | Total stack | Daily profit/loss |
-| --- | --- | ---: | ---: |
-| 2026-12-17 | Opening buy-in | 300.00 | 0.00 |
-| 2026-12-30 | MTT | 268.21 | -31.79 |
-{: #coinpoker-table }
-
-<div class="profit-chart" data-table="coinpoker-table" data-name="CoinPoker"></div>
-
-## Total Net Profit
-
-My net profit was **<span id="prior-profit">-156.03</span>** when I started tracking WPT and CoinPoker separately on December 17, 2026. The chart adds each day’s results from both sites to that starting point. Buy-ins don’t count toward profit.
-
-<div class="profit-chart" id="total-profit" data-name="Combined"></div>
+<span id="prior-profit" hidden>-156.03</span>
+<div class="profit-chart" id="total-profit"></div>
 
 <style>
   body { max-width: 840px; margin: 2rem auto; padding: 0 16px; color: #1e293b; line-height: 1.55; }
@@ -55,7 +40,7 @@ My net profit was **<span id="prior-profit">-156.03</span>** when I started trac
   td:nth-child(2) { overflow-wrap: anywhere; }
   .profit-chart { margin: 18px 0; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; }
   .profit-chart:empty { display: none; }
-  .profit-chart header { display: flex; justify-content: space-between; gap: 8px; padding: 16px 20px 0; font-weight: 600; }
+  .profit-chart header { display: flex; justify-content: space-between; gap: 8px; padding: 16px 20px 0; font-size: 18px; font-weight: 600; }
   .profit-chart svg { display: block; width: 100%; }
   @media (max-width: 540px) {
     table { font-size: 13px; }
@@ -63,4 +48,4 @@ My net profit was **<span id="prior-profit">-156.03</span>** when I started trac
   }
 </style>
 
-<script src="/js/poker-profit.js"></script>
+<script src="/js/poker-profit.js?v=2"></script>
