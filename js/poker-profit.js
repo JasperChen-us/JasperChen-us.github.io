@@ -27,7 +27,7 @@
 
     const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     svg.setAttribute('role', 'group');
-    svg.setAttribute('aria-label', title + ' by recorded day, ' + format(profit));
+    svg.setAttribute('aria-label', title + ' by days played, ' + format(profit));
     host.append(svg);
 
     function draw(tag, attrs, text, parent = svg) {
@@ -56,7 +56,7 @@
 
     function render(width) {
       tip.hidden = true;
-      const left = 52, right = width - 28;
+      const left = 52, right = width - 36;
       const bottom = intervals ? 254 : 142;
       svg.replaceChildren();
       svg.setAttribute('viewBox', '0 0 ' + width + ' ' + (bottom + 38));
@@ -77,7 +77,7 @@
           'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
       }
 
-      const stride = Math.max(1, Math.ceil(intervals * 52 / (right - left)));
+      const stride = Math.max(1, Math.ceil(intervals * 64 / (right - left)));
       for (const [i, d] of data.entries()) {
         const cx = x(i), cy = y(d.profit / 100);
         const details = [d.date, i === 0 ? 'Opening net profit' : 'Daily P/L: ' + format(d.daily),
@@ -103,7 +103,7 @@
         point.onkeydown = e => { if (e.key === 'Escape') tip.hidden = true; };
 
         if (i === intervals || (i % stride === 0 && intervals - i >= stride)) {
-          draw('text', { ...label, x: cx, y: bottom + 24, 'text-anchor': 'middle' }, i ? '#' + i : 'Start');
+          draw('text', { ...label, x: cx, y: bottom + 24, 'text-anchor': 'middle' }, 'Day ' + i);
         }
       }
     }
